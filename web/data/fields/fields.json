@@ -1,6 +1,377 @@
 {
  "fields": [
   {
+   "id": "wk202650_1",
+   "slug": "wide_wk202650_1",
+   "name": "New sky 2026-W50 #1 (RA 131.59, Dec +40.21)",
+   "npix": 197,
+   "pixscale": 6.15,
+   "ra": 131.59059,
+   "dec": 40.21478,
+   "fov_arcmin": 20.2,
+   "dates": [
+    "2025-10-19",
+    "2026-10-25"
+   ],
+   "release": "DR1 + QR3",
+   "sims": [
+    {
+     "x": 90,
+     "y": 85,
+     "shift_px": 2.0
+    }
+   ],
+   "computer": [
+    {
+     "kind": "moved",
+     "x": 6,
+     "y": 51,
+     "from": [
+      7,
+      50
+     ],
+     "snr": 73.4,
+     "known": "Gaia DR3 912303486631739264",
+     "pm": 12.16119106008947,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 132,
+     "y": 23,
+     "from": [
+      132,
+      24
+     ],
+     "snr": 24.3,
+     "known": "CWISE J084603.57+400504.2",
+     "pm": 23.488604429389596,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 105,
+     "y": 30,
+     "from": [
+      104,
+      30
+     ],
+     "snr": 11.2,
+     "known": "Gaia DR3 912291052701599360",
+     "pm": 0,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 182,
+     "y": 112,
+     "from": [
+      181,
+      111
+     ],
+     "snr": 6.2,
+     "known": "Gaia DR3 912343416943905792",
+     "pm": 8.547673601629862,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "fainter",
+     "x": 134,
+     "y": 134,
+     "from": null,
+     "snr": 312.7,
+     "known": "CWISE J084602.37+401649.2",
+     "pm": 109.16816719365707,
+     "vet": 43,
+     "cls": "Not detected"
+    },
+    {
+     "kind": "brighter",
+     "x": 25,
+     "y": 128,
+     "from": null,
+     "snr": 156.1,
+     "known": "CWISE J084701.31+401601.5",
+     "pm": 36.196023185959106,
+     "vet": 43,
+     "cls": "Not detected"
+    },
+    {
+     "kind": "fainter",
+     "x": 167,
+     "y": 50,
+     "from": null,
+     "snr": 29.2,
+     "known": "Gaia DR3 912294900993331840",
+     "pm": 6.786268267612178,
+     "vet": 100,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "fainter",
+     "x": 50,
+     "y": 178,
+     "from": null,
+     "snr": 17.3,
+     "known": "Gaia DR3 912320808236095232",
+     "pm": 4.438553480583511,
+     "vet": 90,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "brighter",
+     "x": 168,
+     "y": 81,
+     "from": null,
+     "snr": 15.1,
+     "known": "CWISE J084544.56+401107.4",
+     "pm": 104.62961203447853,
+     "vet": 50,
+     "cls": "Not detected"
+    },
+    {
+     "kind": "fainter",
+     "x": 47,
+     "y": 181,
+     "from": null,
+     "snr": 10.4,
+     "known": "Gaia DR3 912320842594211072",
+     "pm": 14.635944144468441,
+     "vet": 100,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "fainter",
+     "x": 2,
+     "y": 82,
+     "from": null,
+     "snr": 9.3,
+     "known": "Gaia DR3 912304178122725888",
+     "pm": 3.574264959400744,
+     "vet": 65,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "fainter",
+     "x": 115,
+     "y": 115,
+     "from": null,
+     "snr": 7.6,
+     "known": "Gaia DR3 912318918450444288",
+     "pm": 7.468738313798389,
+     "vet": 88,
+     "cls": "Unclear (noisy colours)"
+    }
+   ],
+   "known": [],
+   "weekly": true,
+   "added": "2026-12-08"
+  },
+  {
+   "id": "wk202650_2",
+   "slug": "wide_wk202650_2",
+   "name": "New sky 2026-W50 #2 (RA 326.77, Dec -29.45)",
+   "npix": 197,
+   "pixscale": 6.15,
+   "ra": 326.77022,
+   "dec": -29.45051,
+   "fov_arcmin": 20.2,
+   "dates": [
+    "2025-05-02",
+    "2026-10-25"
+   ],
+   "release": "DR1 + QR3",
+   "sims": [
+    {
+     "x": 137,
+     "y": 45,
+     "shift_px": 1.9
+    },
+    {
+     "x": 163,
+     "y": 15,
+     "shift_px": 2.1
+    }
+   ],
+   "computer": [
+    {
+     "kind": "moved",
+     "x": 174,
+     "y": 28,
+     "from": [
+      175,
+      27
+     ],
+     "snr": 250.4,
+     "known": "Gaia DR3 6809478718605125376",
+     "pm": 27.648769231197253,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 114,
+     "y": 171,
+     "from": [
+      111,
+      175
+     ],
+     "snr": 213.7,
+     "known": "CWISE J214657.03-291934.8",
+     "pm": 83.32921421146384,
+     "vet": 15,
+     "cls": "Not detected"
+    },
+    {
+     "kind": "moved",
+     "x": 153,
+     "y": 87,
+     "from": [
+      153,
+      88
+     ],
+     "snr": 178.7,
+     "known": "Gaia DR3 6809481360009332736",
+     "pm": 3.2861261387840854,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 107,
+     "y": 181,
+     "from": [
+      108,
+      181
+     ],
+     "snr": 149.7,
+     "known": "Gaia DR3 6809491809665443328",
+     "pm": 14.404831029901045,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 96,
+     "y": 155,
+     "from": [
+      97,
+      154
+     ],
+     "snr": 116.2,
+     "known": "Gaia DR3 6809488575554388864",
+     "pm": 15.258612682678594,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 77,
+     "y": 13,
+     "from": [
+      82,
+      12
+     ],
+     "snr": 102.6,
+     "known": "CWISE J214714.69-293535.1",
+     "pm": 522.6417285394515,
+     "vet": 35,
+     "cls": "Unclear (noisy colours)"
+    },
+    {
+     "kind": "moved",
+     "x": 188,
+     "y": 131,
+     "from": [
+      186,
+      131
+     ],
+     "snr": 96.6,
+     "known": "Gaia DR3 6809485689336463232",
+     "pm": 12.090912289815025,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 125,
+     "y": 168,
+     "from": [
+      125,
+      169
+     ],
+     "snr": 95.6,
+     "known": "Gaia DR3 6809491633571199872",
+     "pm": 5.349941681925141,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 101,
+     "y": 169,
+     "from": [
+      100,
+      169
+     ],
+     "snr": 74.5,
+     "known": "Gaia DR3 6809488751648727040",
+     "pm": 19.164125991028133,
+     "vet": 40,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 8,
+     "y": 42,
+     "from": [
+      13,
+      42
+     ],
+     "snr": 67.4,
+     "known": "CWISE J214746.27-293246.5",
+     "pm": 165.97663716753027,
+     "vet": 40,
+     "cls": "Not detected"
+    },
+    {
+     "kind": "moved",
+     "x": 85,
+     "y": 192,
+     "from": [
+      87,
+      194
+     ],
+     "snr": 64.7,
+     "known": "CWISE J214711.55-291741.9",
+     "pm": 1127.9366401475927,
+     "vet": 80,
+     "cls": "Normal star"
+    },
+    {
+     "kind": "moved",
+     "x": 178,
+     "y": 114,
+     "from": [
+      174,
+      114
+     ],
+     "snr": 61.3,
+     "known": "Gaia DR3 6809484868997676416",
+     "pm": 8.144794963656237,
+     "vet": 40,
+     "cls": "Not detected"
+    }
+   ],
+   "known": [],
+   "weekly": true,
+   "added": "2026-12-08"
+  },
+  {
    "id": "wk202649_1",
    "slug": "wide_wk202649_1",
    "name": "New sky 2026-W49 #1 (RA 306.56, Dec -25.08)",
@@ -3455,5 +3826,5 @@
    "known": []
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-08"
 }
